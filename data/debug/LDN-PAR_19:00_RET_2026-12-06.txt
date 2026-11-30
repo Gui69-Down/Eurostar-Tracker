@@ -29,15 +29,15 @@ samedi 5 décembre
 dim. 6 déc.
 dimanche 6 décembre
 -
-190 €
+115 €
 lun. 7 déc.
 lundi 7 décembre
 -
-75 €
+115 €
 mar. 8 déc.
 mardi 8 décembre
 -
-75 €
+95 €
 Eurostar Standard
 Eurostar Plus
 Eurostar Premier
@@ -55,12 +55,12 @@ minutes
 
 Direct
 
-190 €
+115 €
 
 Meilleur tarif
 ,  Départ de: 08:01, Eurostar Standard, 2 heures 28 minutes, Direct
 
-230 €
+180 €
 
 ,  Départ de: 08:01, Eurostar Plus, 2 heures 28 minutes, Direct
 
@@ -83,11 +83,11 @@ Direct
 
 190 €
 
-Meilleur tarif
 ,  Départ de: 09:31, Eurostar Standard, 2 heures 28 minutes, Direct
 
-255 €
+280 €
 
+30 places restantes
 ,  Départ de: 09:31, Eurostar Plus, 2 heures 28 minutes, Direct
 
 325 €
@@ -113,10 +113,10 @@ Direct
 
 280 €
 
-28 places restantes
+26 places restantes
 ,  Départ de: 10:31, Eurostar Plus, 2 heures 27 minutes, Direct
 
-325 €
+350 €
 
 ,  Départ de: 10:31, Eurostar Premier, 2 heures 27 minutes, Direct
 Votre voyage
@@ -139,14 +139,12 @@ Direct
 
 345 €
 
-9 places restantes
+8 places restantes
 ,  Départ de: 11:31, Eurostar Plus, 2 heures 31 minutes, Direct
-+5 €
-Surclassez-vous en Eurostar Premier pour +5 €
 
-350 €
+395 €
 
-12 places restantes
+11 places restantes
 ,  Départ de: 11:31, Eurostar Premier, 2 heures 31 minutes, Direct
 Votre voyage
 Départ de:
@@ -164,9 +162,8 @@ Direct
 Non disponible
 ,  Départ de: 13:31, Eurostar Standard, 2 heures 24 minutes, Direct
 
-345 €
+280 €
 
-4 places restantes
 ,  Départ de: 13:31, Eurostar Plus, 2 heures 24 minutes, Direct
 Non disponible
 ,  Départ de: 13:31, Eurostar Premier, 2 heures 24 minutes, Direct
@@ -186,17 +183,14 @@ Direct
 
 285 €
 
-16 places restantes
+12 places restantes
 ,  Départ de: 14:31, Eurostar Standard, 2 heures 32 minutes, Direct
 
 345 €
 
-17 places restantes
+10 places restantes
 ,  Départ de: 14:31, Eurostar Plus, 2 heures 32 minutes, Direct
-
-395 €
-
-Dernière place
+Non disponible
 ,  Départ de: 14:31, Eurostar Premier, 2 heures 32 minutes, Direct
 Votre voyage
 Départ de:
@@ -218,11 +212,12 @@ Direct
 
 345 €
 
-21 places restantes
+10 places restantes
 ,  Départ de: 15:31, Eurostar Plus, 2 heures 36 minutes, Direct
 
 395 €
 
+27 places restantes
 ,  Départ de: 15:31, Eurostar Premier, 2 heures 36 minutes, Direct
 Votre voyage
 Départ de:
@@ -237,17 +232,14 @@ heures
 minutes
 
 Direct
-
-285 €
-
-Dernière place
+Non disponible
 ,  Départ de: 16:31, Eurostar Standard, 2 heures 31 minutes, Direct
 Non disponible
 ,  Départ de: 16:31, Eurostar Plus, 2 heures 31 minutes, Direct
 
 395 €
 
-11 places restantes
+8 places restantes
 ,  Départ de: 16:31, Eurostar Premier, 2 heures 31 minutes, Direct
 Votre voyage
 Départ de:
@@ -267,12 +259,12 @@ Non disponible
 
 345 €
 
-21 places restantes
+13 places restantes
 ,  Départ de: 18:01, Eurostar Plus, 2 heures 28 minutes, Direct
 
 395 €
 
-18 places restantes
+15 places restantes
 ,  Départ de: 18:01, Eurostar Premier, 2 heures 28 minutes, Direct
 Votre voyage
 Départ de:
@@ -292,12 +284,12 @@ Non disponible
 
 345 €
 
-21 places restantes
+17 places restantes
 ,  Départ de: 19:01, Eurostar Plus, 2 heures 34 minutes, Direct
 
 395 €
 
-6 places restantes
+Plus que 2 places
 ,  Départ de: 19:01, Eurostar Premier, 2 heures 34 minutes, Direct
 Aperçu du voyage
 165,00 €
